@@ -45,9 +45,9 @@
 
   .controls {
     display: flex;
-    justify-content: center;
-    gap: 1rem;
-    padding: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
     background: rgba(255,255,255,0.05);
     backdrop-filter: blur(6px);
   }
@@ -70,6 +70,7 @@
   @media (max-width: 768px) {
     h1 { font-size: 1.8rem; }
     p { font-size: 1rem; }
+    .controls { flex-direction: column; gap: 0.5rem; }
   }
 </style>
 </head>
@@ -123,8 +124,8 @@
 </div>
 
 <div class="controls">
-  <button onclick="prevSlide()">◀ הקודם</button>
-  <button onclick="nextSlide()">הבא ▶</button>
+  <button onclick="nextSlide()">⬅️ הבא</button>
+  <button onclick="prevSlide()">הקודם ➡️</button>
   <button onclick="openScript()">📜 תסריט המצגת</button>
 </div>
 
