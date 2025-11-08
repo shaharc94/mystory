@@ -76,6 +76,7 @@
 </head>
 <body>
 
+<!-- שקופיות המצגת -->
 <div class="slide active">
   <h1>המסע שלי עם ChatGPT</h1>
   <p>מסע של גילוי, למידה, השראה ויזמות – איך כלי טכנולוגי הפך לשותף אישי במסע ההתפתחות שלי.</p>
@@ -83,36 +84,36 @@
 
 <div class="slide">
   <h1>שלב ראשון – סקרנות וגילוי</h1>
-  <p>הכול התחיל מסקרנות פשוטה. נכנסתי ל-ChatGPT רק כדי לבדוק מה זה.  
-  גיליתי כלי שמקשיב, שואל חזרה, ופותח מחשבה.  
+  <p>הכול התחיל מסקרנות פשוטה. נכנסתי ל-ChatGPT רק כדי לבדוק מה זה.<br>
+  גיליתי כלי שמקשיב, שואל חזרה, ופותח מחשבה.<br>
   למדתי שלא צריך לדעת הכול כדי להתחיל – רק לדעת לשאול.</p>
 </div>
 
 <div class="slide">
   <h1>שלב שני – למידה והתנסות</h1>
-  <p>התחלתי לשלב את הכלי בעבודה שלי בפיתוח למידה דיגיטלית.  
-  יצרתי תסריטים, טקסטים, רעיונות.  
+  <p>התחלתי לשלב את הכלי בעבודה שלי בפיתוח למידה דיגיטלית.<br>
+  יצרתי תסריטים, טקסטים ורעיונות.<br>
   הבנתי שזה לא רק טכנולוגיה – זו דרך לחשוב בצורה חדשה.</p>
 </div>
 
 <div class="slide">
   <h1>שלב שלישי – משמעות</h1>
-  <p>התחלתי לראות איך ChatGPT יכול להיות גם כלי טיפולי וחברתי.  
-  נולד הרעיון ללמד נפגעי ראש להשתמש בו – כדי לשפר את חייהם.  
+  <p>התחלתי לראות איך ChatGPT יכול להיות גם כלי טיפולי וחברתי.<br>
+  נולד הרעיון ללמד נפגעי ראש להשתמש בו – כדי לשפר את חייהם.<br>
   שם הבנתי: כשיש סיבה אמיתית, לטכנולוגיה יש לב.</p>
 </div>
 
 <div class="slide">
   <h1>שלב רביעי – יצירה ויזמות</h1>
-  <p>עברתי מהתנסות ליצירה: הרצאות, לומדות, סדנאות.  
-  יצרתי מוצרים מבוססי בינה מלאכותית,  
-  והבנתי שהידע שווה כשמיישמים אותו.</p>
+  <p>עברתי מהתנסות ליצירה: הרצאות, לומדות, סדנאות.<br>
+  יצרתי מוצרים מבוססי בינה מלאכותית.<br>
+  הבנתי שהידע שווה רק כשמיישמים אותו.</p>
 </div>
 
 <div class="slide">
   <h1>שלב חמישי – הבשלה</h1>
-  <p>היום אני לא רק משתמש ב-AI – אני יוצר איתו.  
-  הוא חלק מהעבודה, מהמכירות, מהיזמות.  
+  <p>היום אני לא רק משתמש ב-AI – אני יוצר איתו.<br>
+  הוא חלק מהעבודה, מהמכירות, מהיזמות.<br>
   מהתחלה של שאלה – זה הפך לכלי שמאפשר לי לחלום ולבנות.</p>
 </div>
 
@@ -123,6 +124,7 @@
   תודה שהקשבתם ❤️</p>
 </div>
 
+<!-- כפתורי ניווט -->
 <div class="controls">
   <button onclick="nextSlide()">⬅️ הבא</button>
   <button onclick="prevSlide()">הקודם ➡️</button>
@@ -150,32 +152,111 @@
   }
 
   function openScript() {
-    const scriptText = `
-    תסריט ההרצאה:
+    const scriptSlides = [
+      {
+        title: "פתיחה – מי אני ולמה ChatGPT?",
+        text: "שלום לכולם, אני שחר כהן. היום אספר לכם איך ChatGPT הפך לשותף במסע האישי שלי – לא רק כלי עבודה, אלא כלי לשינוי מחשבתי ורגשי."
+      },
+      {
+        title: "שלב ראשון – סקרנות וגילוי",
+        text: "בהתחלה נכנסתי רק כדי לבדוק. זה היה ניסוי, משחק. שאלתי שאלות פשוטות – ופתאום קיבלתי תשובות שגרמו לי לחשוב אחרת.\nשם הבנתי משהו חשוב: לא צריך לדעת הכול כדי להתחיל, רק לדעת לשאול."
+      },
+      {
+        title: "שלב שני – למידה והתנסות",
+        text: "התחלתי לשלב את ChatGPT בעבודה שלי בלמידה דיגיטלית. כתבתי תסריטים, רעיונות, ואפילו תכניות הדרכה. כל יום גיליתי שימוש חדש.\nראיתי שטכנולוגיה היא לא רק קוד – היא שפה חדשה לחשיבה."
+      },
+      {
+        title: "שלב שלישי – משמעות",
+        text: "אז עלתה בי השאלה – האם אפשר להשתמש ב-AI כדי לעזור לאחרים?\nנולד הרעיון ללמד אנשים עם פגיעות מוחיות להשתמש בו כדי לשפר את חייהם.\nהבנתי שטכנולוגיה יכולה גם לרפא. שכשיש סיבה אמיתית, לטכנולוגיה יש לב."
+      },
+      {
+        title: "שלב רביעי – יצירה ויזמות",
+        text: "עברתי ממצב של לומד – למצב של יוצר. התחלתי להעביר סדנאות, לפתח לומדות, לבנות מערכות מבוססות AI.\nהבנתי שהידע שווה רק כשמיישמים אותו. זה כבר לא היה ניסוי – זו הייתה שליחות."
+      },
+      {
+        title: "שלב חמישי – הבשלה",
+        text: "היום ChatGPT הוא חלק ממני. מהעבודה, מהיזמות, מהיצירה.\nבהתחלה ביקשתי שיעזור לי לחשוב – היום הוא עוזר לי לחלום ולבנות."
+      },
+      {
+        title: "סיום – המסר לקהל",
+        text: "אני מאמין שכל אחד יכול להשתמש בטכנולוגיה כדי להתקרב לעצמו ולאחרים.\nלא מדובר במכונה חכמה – מדובר בכלי שמחזיר אותנו לחשוב, ליצור ולהרגיש.\nתודה שהקשבתם ❤️"
+      }
+    ];
 
-    שקופית 1 – פתיחה:
-    "שלום לכולם, אני שחר כהן, והיום אספר לכם איך ChatGPT הפך לשותף אמיתי במסע האישי שלי..."
+    const scriptWindow = window.open("", "_blank", "width=600,height=700,scrollbars=yes,resizable=yes");
+    scriptWindow.document.write(`
+      <html lang='he' dir='rtl'>
+      <head>
+      <meta charset='UTF-8'>
+      <title>תסריט המצגת</title>
+      <style>
+        body {
+          font-family: "Assistant", sans-serif;
+          margin: 0;
+          background: linear-gradient(135deg, #fafafa, #eee);
+          color: #222;
+          display: flex;
+          flex-direction: column;
+          height: 100vh;
+          overflow: hidden;
+        }
+        .script-slide {
+          display: none;
+          flex: 1;
+          padding: 2rem;
+          overflow-y: auto;
+        }
+        .script-slide.active { display: block; }
+        h2 { color: #b2c70c; margin-bottom: 1rem; }
+        pre { white-space: pre-wrap; line-height: 1.7; font-size: 1.1rem; }
+        .controls {
+          display: flex;
+          justify-content: space-between;
+          padding: 1rem 2rem;
+          background: rgba(0,0,0,0.05);
+        }
+        button {
+          background: #b2c70c;
+          border: none;
+          padding: 0.6rem 1.4rem;
+          border-radius: 10px;
+          cursor: pointer;
+          font-weight: bold;
+        }
+        button:hover { background: #d2e22b; }
+      </style>
+      </head>
+      <body>
+        ${scriptSlides.map((s, i) => `
+          <div class='script-slide ${i === 0 ? "active" : ""}'>
+            <h2>${s.title}</h2>
+            <pre>${s.text}</pre>
+          </div>
+        `).join("")}
 
-    שקופית 2 – סקרנות וגילוי:
-    "בהתחלה זה היה משחק, ניסוי. רציתי לראות מה הוא יודע... עד שהבנתי – זה לא הוא, זה אני."
+        <div class="controls">
+          <button id="next">⬅️ הבא</button>
+          <button id="prev">הקודם ➡️</button>
+        </div>
 
-    שקופית 3 – למידה והתנסות:
-    "עם הזמן גיליתי איך אפשר להשתמש בזה לפיתוח לומדות, לכתיבה, להפקת רעיונות..."
-
-    שקופית 4 – משמעות:
-    "ואז בא הרגע שהבנתי שטכנולוגיה יכולה גם לרפא. שהיא יכולה לתת תקווה."
-
-    שקופית 5 – יצירה ויזמות:
-    "עברתי משלב ההתנסות לשלב העשייה. הרצאות, פרויקטים, יזמות."
-
-    שקופית 6 – הבשלה:
-    "היום זו כבר שותפות אמיתית. אני לא רק משתמש בטכנולוגיה – אני יוצר איתה."
-
-    שקופית 7 – סיום:
-    "בהתחלה ביקשתי שיעזור לי לחשוב – היום הוא עוזר לי לחלום."
-    `;
-    const newWindow = window.open("", "_blank", "width=600,height=700,scrollbars=yes,resizable=yes");
-    newWindow.document.write(`<pre style="white-space: pre-wrap; font-family: Assistant, sans-serif; direction: rtl; padding: 20px;">${scriptText}</pre>`);
+        <script>
+          let index = 0;
+          const slides = document.querySelectorAll('.script-slide');
+          function show(i) {
+            slides.forEach((s, n) => s.classList.toggle('active', n === i));
+          }
+          document.getElementById('next').onclick = () => {
+            index = (index + 1) % slides.length;
+            show(index);
+          };
+          document.getElementById('prev').onclick = () => {
+            index = (index - 1 + slides.length) % slides.length;
+            show(index);
+          };
+        <\/script>
+      </body>
+      </html>
+    `);
   }
 </script>
 
